@@ -73,7 +73,7 @@ wget http://support.garz-fricke.com/products/Cupid/Linux/Releases/linux-1.47.0-0
 tar -xf OSELAS.BSP-GUF-Linux-1.47.0-0.tar.bz2
 </pre>
 
-## Patch that addes CUPID platform support to kernel 2.6.33
+## Patch that addes Anboard platform support to kernel 2.6.33
 
 <pre>
 gedit OSELAS.BSP-GUF-Linux-1.47.0-0/patches/linux-2.6.33/1102-mx3-add-support-for-Garz-Fricke-CUPID.patch
