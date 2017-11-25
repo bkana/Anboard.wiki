@@ -49,15 +49,15 @@ grep -R "smsc95" arch/arm | grep *dts*
 
 <pre>
 cd ~/yocto-schulung/linux
-quilt new add-cupid-support.patch # create a new empty patch
+quilt new add-anboard-support.patch # create a new empty patch
 nano patches/series # check if the patch is on the stack
-touch arch/arm/boot/dts/imx35-cupid.dts # add a new empty dts file
-quilt add arch/arm/boot/dts/imx35-cupid.dts # add the dts file to the patch on top
+touch arch/arm/boot/dts/imx35-anboard.dts # add a new empty dts file
+quilt add arch/arm/boot/dts/imx35-anboard.dts # add the dts file to the patch on top
 cd arch/arm/boot/dts
-cp imx35-pdk.dts imx35-cupid.dts # copy a well known similar platform
+cp imx35-pdk.dts imx35-anboard.dts # copy a well known similar platform
 cd -
 quilt refresh # refresh the patch
-nano patches/add-cupid-support.patch # check if the new dts file for CUPID is added to the patch
+nano patches/add-anboard-support.patch # check if the new dts file for Anboard is added to the patch
 </pre>
 
 We will need this patch later in our Yocto bsp to continue adding the CUPID BSP support.
