@@ -1,4 +1,4 @@
-The following steps were necessary to add the new CUPID platfrom to our BSP:
+The following steps were necessary to add the new Anboard platfrom to our BSP:
 
 1. Add the 'anboard' platform to the Boot2Qt init script: https://github.com/bkana/Anboard/commit/9a43fc45d0a37329ccc12e5700531fd16efda874#diff-075aa82e87d29308d1bb0eb8211332e2
 1. Add a Anboard distro configuration: https://github.com/bkana/Anboard/commit/9a43fc45d0a37329ccc12e5700531fd16efda874#diff-e4f0d12be6fedf0ec48d22ea89a000d9
