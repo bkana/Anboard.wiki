@@ -1,12 +1,12 @@
 # Needed packages
 
-<pre>
+
 sudo apt-get install quilt # needed to work with patches in Yocto
 sudo apt-get install lzop # file compressor to generate zImage
 sudo apt-get install gcc-arm-linux-gnueabihf # hard float toolchain
 sudo apt-get install libncurses5-dev # needed to work with kernel
 sudo apt-get install libssl-dev # install openssl library if kernel fail
-</pre>
+
 
 # Compile kernel
 
