@@ -62,7 +62,7 @@ nano patches/add-anboard-support.patch # check if the new dts file for Anboard i
 
 We will need this patch later in our Yocto bsp to continue adding the CUPID BSP support.
 
-# Things to be added to the kernel to get full CUPID support
+# Things to be added to the kernel to get full Anboard support
 
 We can check Garz & Fricker PTXDist BSP with kernel 2.6.33. This is a mainline kernel with serveral patches added by GuF.
 
